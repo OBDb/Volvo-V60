@@ -108,6 +108,7 @@ supported_commands_by_ecu:
   - 797.22DD01:V60_ODO_SAS
   "7DF":
   - 7DF.010D
+  - 7DF.0110
   - 7DF.0124
   - 7DF.012F
   - 7DF.0131
