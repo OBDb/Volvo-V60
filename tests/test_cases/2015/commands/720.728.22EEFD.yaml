@@ -1,8 +1,8 @@
 command_id: 720.728.22EEFD
 test_cases:
 - expected_values:
-    V60_DIST_EMPTY_MS_CAN: 92
-  response: 7280562EEFD005C
+    V60_DIST_EMPTY_MS_CAN: 76
+  response: 7280562EEFD004C
 - expected_values:
     V60_DIST_EMPTY_MS_CAN: 508
   response: 7280562EEFD01FC
