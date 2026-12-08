@@ -1,14 +1,14 @@
 command_id: 7E0.0144
 test_cases:
 - expected_values:
-    EQ_RAT: 0.79276
-  response: '7E80441446579'
+    EQ_RAT: 0.79242
+  response: 7E8044144656E
 - expected_values:
-    EQ_RAT: 0.88242
-  response: 7E804414470F3
+    EQ_RAT: 0.85907
+  response: 7E80441446DF6
 - expected_values:
-    EQ_RAT: 0.99301
-  response: 7E80441447F1B
+    EQ_RAT: 0.99252
+  response: 7E80441447F0B
 - expected_values:
-    EQ_RAT: 1.01083
-  response: '7E80441448163'
+    EQ_RAT: 1.05096
+  response: '7E80441448686'
