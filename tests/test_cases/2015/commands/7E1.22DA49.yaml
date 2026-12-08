@@ -1,0 +1,5 @@
+command_id: 7E1.22DA49
+test_cases:
+- expected_values:
+    V60_LINEAR_P_SOLENOID_SLT_REQ: 922
+  response: 7E90562DA49039A

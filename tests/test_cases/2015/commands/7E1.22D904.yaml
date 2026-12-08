@@ -1,0 +1,5 @@
+command_id: 7E1.22D904
+test_cases:
+- expected_values:
+    V60_ATF_T_VAR_2: 4603
+  response: 7E90562D90411FB

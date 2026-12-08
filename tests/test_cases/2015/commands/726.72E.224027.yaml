@@ -1,6 +1,9 @@
 command_id: 726.72E.224027
 test_cases:
 - expected_values:
+    V60_BAT_OPERATION_TIME: 162
+  response: 72E0562402700A2
+- expected_values:
     V60_BAT_OPERATION_TIME: 969
   response: 72E0562402703C9
 - expected_values:

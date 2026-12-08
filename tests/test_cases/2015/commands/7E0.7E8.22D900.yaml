@@ -12,3 +12,6 @@ test_cases:
 - expected_values:
     V60_AC_P: 616
   response: 7E80562D9000C08
+- expected_values:
+    V60_AC_P: 0
+  response: 7E80762D90000000000

@@ -1,6 +1,9 @@
 command_id: 7E0.7E8.22F411
 test_cases:
 - expected_values:
+    V60_THROTTLE_ABS_POS: 18.43137
+  response: 7E80462F4112F
+- expected_values:
     V60_THROTTLE_ABS_POS: 30.19608
   response: 7E80462F4114D
 - expected_values:

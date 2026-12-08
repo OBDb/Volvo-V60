@@ -1,0 +1,5 @@
+command_id: 7E1.22DA4B
+test_cases:
+- expected_values:
+    V60_LOCK_UP_SOLENOID_SLU_REQ: 100
+  response: 7E90562DA4B0064

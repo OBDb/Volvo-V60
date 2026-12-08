@@ -1,0 +1,5 @@
+command_id: 7E1.22DA3B
+test_cases:
+- expected_values:
+    V60_ATF_T_VAR_2_7E1: 67
+  response: 7E90562DA3B0043

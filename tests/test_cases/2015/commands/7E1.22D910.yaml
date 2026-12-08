@@ -1,0 +1,5 @@
+command_id: 7E1.22D910
+test_cases:
+- expected_values:
+    V60_SLC3_CURRENT: 0
+  response: 7E90562D9100000

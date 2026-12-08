@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     V60_AC_RELAY: 0
   response: 7E80462D90900
+- expected_values:
+    V60_AC_RELAY: 1
+  response: 7E80462D90901

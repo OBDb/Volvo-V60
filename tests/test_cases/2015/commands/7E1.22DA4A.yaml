@@ -1,0 +1,17 @@
+command_id: 7E1.22DA4A
+test_cases:
+- expected_values:
+    V60_LINEAR_P_SOLENOID_SLT_CURRENT: 919
+  response: 7E90562DA4A0397
+- expected_values:
+    V60_LINEAR_P_SOLENOID_SLT_CURRENT: 920
+  response: 7E90562DA4A0398
+- expected_values:
+    V60_LINEAR_P_SOLENOID_SLT_CURRENT: 922
+  response: 7E90562DA4A039A
+- expected_values:
+    V60_LINEAR_P_SOLENOID_SLT_CURRENT: 923
+  response: 7E90562DA4A039B
+- expected_values:
+    V60_LINEAR_P_SOLENOID_SLT_CURRENT: 924
+  response: 7E90562DA4A039C

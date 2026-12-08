@@ -1,0 +1,5 @@
+command_id: 7E1.22DA47
+test_cases:
+- expected_values:
+    V60_GEAR_RAT_EXPECTED: 5.25
+  response: 7E90562DA471482

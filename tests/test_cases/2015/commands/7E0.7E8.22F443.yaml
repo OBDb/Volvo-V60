@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.22F443
+test_cases:
+- expected_values:
+    V60_LOAD: 0
+  response: 7E80562F4430000
+- expected_values:
+    V60_LOAD: 12.94118
+  response: 7E80562F4430021
+- expected_values:
+    V60_LOAD: 13.33333
+  response: 7E80562F4430022
+- expected_values:
+    V60_LOAD: 13.72549
+  response: 7E80562F4430023
