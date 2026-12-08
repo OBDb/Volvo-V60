@@ -1,0 +1,17 @@
+command_id: 7E0.7E8.22033E
+test_cases:
+- expected_values:
+    V60_BOOST_P_AFTER: 102.47328
+  response: 7E80562033E3477
+- expected_values:
+    V60_BOOST_P_AFTER: 102.54962
+  response: 7E80562033E3481
+- expected_values:
+    V60_BOOST_P_AFTER: 102.63359
+  response: 7E80562033E348C
+- expected_values:
+    V60_BOOST_P_AFTER: 102.79389
+  response: 7E80562033E34A1
+- expected_values:
+    V60_BOOST_P_AFTER: 102.87786
+  response: 7E80562033E34AC

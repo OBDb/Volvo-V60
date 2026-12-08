@@ -1,0 +1,8 @@
+command_id: 760.768.22EE07
+test_cases:
+- expected_values:
+    V60_FL_BRAKE_DISC_T_CALC: 39.6
+    V60_FR_BRAKE_DISC_T_CALC: 39.6
+    V60_RL_BRAKE_DISC_T_CALC: 39.6
+    V60_RR_BRAKE_DISC_T_CALC: 39.6
+  response: 7680762EE070B0B0B0B

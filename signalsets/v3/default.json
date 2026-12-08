@@ -182,7 +182,7 @@
   "signals": [
     {"id": "V60_SECONDARY_BAT_CHG", "path": "Battery", "fmt": { "len": 16, "max": 65535, "unit": "seconds" }, "name": "Secondary battery charge time"}
   ]},
-{ "hdr": "726", "rax": "72E", "dbg": true, "cmd": {"22": "EED4"}, "freq": 5,
+{ "hdr": "726", "rax": "72E", "cmd": {"22": "EED4"}, "freq": 5, "dbgfilter": { "to": 2014, "from": 2016 },
   "signals": [
     {"id": "V60_SECONDARY_BAT_V_LATEST", "path": "Battery", "fmt": { "len": 8, "max": 25.5, "div": 10, "unit": "volts" }, "name": "Secondary battery voltage latest stored"}
   ]},
@@ -202,7 +202,7 @@
   "signals": [
     {"id": "V60_STEER_WHL_ANG", "path": "Tires", "fmt": { "len": 8, "max": 1020, "mul": 4, "unit": "unknown" }, "name": "Steering wheel angle velocity"}
   ]},
-{ "hdr": "730", "rax": "738", "dbg": true, "cmd": {"22": "330C"}, "freq": 0.25,
+{ "hdr": "730", "rax": "738", "cmd": {"22": "330C"}, "freq": 0.25, "dbgfilter": { "to": 2014, "from": 2016 },
   "signals": [
     {"id": "V60_STEER_SHFT_TQ", "path": "Engine", "fmt": { "len": 8, "max": 12.8, "min": -12.7, "div": 10, "add": -12.7, "unit": "newtonMeters" }, "name": "Steering shaft torque"}
   ]},
@@ -226,7 +226,7 @@
   "signals": [
     {"id": "V60_SERVO_CTRL_MODULE_T", "path": "Engine", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Servo control module temperature"}
   ]},
-{ "hdr": "730", "rax": "738", "dbg": true, "cmd": {"22": "DD01"}, "freq": 30,
+{ "hdr": "730", "rax": "738", "cmd": {"22": "DD01"}, "freq": 30, "dbgfilter": { "to": 2014, "from": 2016 },
   "signals": [
     {"id": "V60_ODO_PSCM", "path": "Trips", "fmt": { "len": 24, "max": 16777215, "unit": "kilometers" }, "name": "Odometer", "suggestedMetric": "odometer"}
   ]},
@@ -246,19 +246,19 @@
   "signals": [
     {"id": "V60_RR_INNER_DIST", "path": "Trips", "fmt": { "len": 8, "max": 255, "unit": "unknown" }, "name": "Rear right inner distance"}
   ]},
-{ "hdr": "736", "rax": "73E", "dbg": true, "cmd": {"22": "B116"}, "freq": 30,
+{ "hdr": "736", "rax": "73E", "cmd": {"22": "B116"}, "freq": 30, "dbgfilter": { "to": 2014, "from": 2016 },
   "signals": [
     {"id": "V60_FL_DIST", "path": "Trips", "fmt": { "len": 8, "max": 255, "unit": "unknown" }, "name": "Front left distance"}
   ]},
-{ "hdr": "736", "rax": "73E", "dbg": true, "cmd": {"22": "B117"}, "freq": 30,
+{ "hdr": "736", "rax": "73E", "cmd": {"22": "B117"}, "freq": 30, "dbgfilter": { "to": 2014, "from": 2016 },
   "signals": [
     {"id": "V60_FR_DIST", "path": "Trips", "fmt": { "len": 8, "max": 255, "unit": "unknown" }, "name": "Front right distance"}
   ]},
-{ "hdr": "736", "rax": "73E", "dbg": true, "cmd": {"22": "B118"}, "freq": 30,
+{ "hdr": "736", "rax": "73E", "cmd": {"22": "B118"}, "freq": 30, "dbgfilter": { "to": 2014, "from": 2016 },
   "signals": [
     {"id": "V60_FL_INNER_DIST", "path": "Trips", "fmt": { "len": 8, "max": 255, "unit": "unknown" }, "name": "Front left inner distance"}
   ]},
-{ "hdr": "736", "rax": "73E", "dbg": true, "cmd": {"22": "B119"}, "freq": 30,
+{ "hdr": "736", "rax": "73E", "cmd": {"22": "B119"}, "freq": 30, "dbgfilter": { "to": 2014, "from": 2016 },
   "signals": [
     {"id": "V60_FR_INNER_DIST", "path": "Trips", "fmt": { "len": 8, "max": 255, "unit": "unknown" }, "name": "Front right inner distance"}
   ]},
@@ -367,7 +367,7 @@
   "signals": [
     {"id": "V60_BRAKE_P", "path": "Control", "fmt": { "len": 16, "max": 21845, "div": 3, "unit": "bars" }, "name": "Brake pressure"}
   ]},
-{ "hdr": "760", "rax": "768", "dbg": true, "cmd": {"22": "2B35"}, "freq": 0.25,
+{ "hdr": "760", "rax": "768", "cmd": {"22": "2B35"}, "freq": 0.25, "dbgfilter": { "to": 2014, "from": 2016 },
   "signals": [
     {"id": "V60_PEDAL_POS_SENS", "path": "Engine", "fmt": { "len": 16, "max": 2621, "div": 25, "unit": "millimeters" }, "name": "- pedal position sensor"}
   ]},
@@ -383,19 +383,19 @@
   "signals": [
     {"id": "V60_OUTDOOR_T_BCM", "path": "Engine", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Outdoor temperature, BCM"}
   ]},
-{ "hdr": "760", "rax": "768", "dbg": true, "cmd": {"22": "EE03"}, "freq": 0.25,
+{ "hdr": "760", "rax": "768", "cmd": {"22": "EE03"}, "freq": 0.25, "dbgfilter": { "to": 2014, "from": 2016 },
   "signals": [
     {"id": "V60_SAS_STEER_WHL_ANG",    "path": "Tires",    "fmt": {           "len": 16, "max": 1433,  "min": -1433, "div": 22.8533, "sign": true, "unit": "degrees"                }, "name": "Steering wheel angle sensor offset"},
     {"id": "V60_BRAKE_P_SENS_OFFSET",  "path": "Control",  "fmt": {"bix": 32, "len": 16, "max": 40.95,               "div": 1600,                  "unit": "bars"                   }, "name": "Brake pressure sensor offset"},
     {"id": "V60_LATERAL",              "path": "Movement", "fmt": {"bix": 48, "len": 16, "max": 0.579,               "div": 113000,                "unit": "metersPerSecondSquared" }, "name": "Lateral acceleration sensor offset"},
     {"id": "V60_YAW_RATE_SENS_OFFSET", "path": "Engine",   "fmt": {"bix": 64, "len": 16, "max": 18.72,               "div": 3500,                  "unit": "unknown"                }, "name": "Yaw rate sensor offset"}
   ]},
-{ "hdr": "760", "rax": "768", "dbg": true, "cmd": {"22": "EE04"}, "freq": 0.25,
+{ "hdr": "760", "rax": "768", "cmd": {"22": "EE04"}, "freq": 0.25, "dbgfilter": { "to": 2014, "from": 2016 },
   "signals": [
     {"id": "V60_SAS_STEER_WHL_ANG_SENS", "path": "Tires",    "fmt": {           "len": 16, "max": 22.42,  "min": -22.42, "div": 1461,    "sign": true, "unit": "degrees"                }, "name": "Steering wheel angle sensor stored offset"},
     {"id": "V60_LATERAL_ACCELEROMETER",  "path": "Movement", "fmt": {"bix": 48, "len": 16, "max": 0.0588,                "div": 1113000,               "unit": "metersPerSecondSquared" }, "name": "Lateral acceleration sensor stored offset"}
   ]},
-{ "hdr": "760", "rax": "768", "dbg": true, "cmd": {"22": "EE07"}, "freq": 5,
+{ "hdr": "760", "rax": "768", "cmd": {"22": "EE07"}, "freq": 5, "dbgfilter": { "to": 2014, "from": 2016 },
   "signals": [
     {"id": "V60_FL_BRAKE_DISC_T_CALC", "path": "Control", "fmt": {           "len": 8, "max": 918, "mul": 18, "div": 5, "unit": "celsius" }, "name": "Front left brake disc temperature, calculated"},
     {"id": "V60_FR_BRAKE_DISC_T_CALC", "path": "Control", "fmt": {"bix": 8,  "len": 8, "max": 918, "mul": 18, "div": 5, "unit": "celsius" }, "name": "Front right brake disc temperature, calculated"},
@@ -415,11 +415,11 @@
   "signals": [
     {"id": "V60_ODO_SAS", "path": "Trips", "fmt": { "len": 24, "max": 16777215, "unit": "kilometers" }, "name": "Odometer", "suggestedMetric": "odometer"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "033E"}, "freq": 1,
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "033E"}, "freq": 1, "dbgfilter": { "to": 2014, "from": 2016 },
   "signals": [
     {"id": "V60_BOOST_P_AFTER", "path": "Battery", "fmt": { "len": 16, "max": 500, "min": -0.0534, "div": 131, "add": -0.053435, "unit": "kilopascal" }, "name": "Boost pressure after turbocharger"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "0341"}, "freq": 5,
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "0341"}, "freq": 5, "dbgfilter": { "to": 2014, "from": 2016 },
   "signals": [
     {"id": "V60_BOOST_AIR_T_7E0", "path": "Engine", "fmt": { "len": 8, "max": 119, "min": -40, "mul": 5, "div": 8, "add": -40, "unit": "celsius" }, "name": "Boost air temperature"}
   ]},
@@ -463,7 +463,7 @@
   "signals": [
     {"id": "V60_SYSTEM_RELAY", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "System relay"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "D950"}, "freq": 1,
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "D950"}, "freq": 1, "dbgfilter": { "to": 2014, "from": 2016 },
   "signals": [
     {"id": "V60_STARTER_RELAY", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Starter relay"}
   ]},
@@ -491,7 +491,7 @@
   "signals": [
     {"id": "V60_GLOW_PLUGS", "path": "Engine", "fmt": {"bix": 16, "len": 16, "max": 655, "div": 100, "unit": "percent" }, "name": "Glow plugs"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "D9A1"}, "freq": 5,
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "D9A1"}, "freq": 5, "dbgfilter": { "to": 2014, "from": 2016 },
   "signals": [
     {"id": "V60_ATF_T_VAR_3", "path": "Transmission", "fmt": { "len": 8, "max": 195, "min": -60, "add": -60, "unit": "celsius" }, "name": "Transmission fluid temperature, variant 3"}
   ]},
@@ -499,7 +499,7 @@
   "signals": [
     {"id": "V60_TMAP_IAT", "path": "Engine", "fmt": { "len": 16, "max": 3003, "min": -3549, "div": 10, "add": -273.14, "sign": true, "unit": "celsius" }, "name": "Intake air temperature, manifold sensor"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "D9B8"}, "freq": 5,
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "D9B8"}, "freq": 5, "dbgfilter": { "to": 2014, "from": 2016 },
   "signals": [
     {"id": "V60_CTRL_MODULE_T", "path": "Engine", "fmt": { "len": 8, "max": 119, "min": -40, "mul": 5, "div": 8, "add": -40, "unit": "celsius" }, "name": "Control module temperature"}
   ]},
@@ -544,7 +544,7 @@
   "signals": [
     {"id": "V60_STARTER_RELAY_1", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Starter relay 1"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "DA40"}, "freq": 0.25,
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "DA40"}, "freq": 0.25, "dbgfilter": { "to": 2014, "from": 2016 },
   "signals": [
     {"id": "V60_GEAR_POS", "path": "Transmission", "fmt": { "len": 8, "max": 127, "min": -128, "sign": true, "unit": "scalar" }, "name": "Gear, AT position"}
   ]},
@@ -651,7 +651,7 @@
   "signals": [
     {"id": "V60_CALC_LOAD", "path": "Engine", "fmt": { "len": 8, "max": 100, "mul": 20, "div": 51, "unit": "percent" }, "name": "Calculated load", "suggestedMetric": "engineLoad"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "F40E"}, "freq": 1,
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "F40E"}, "freq": 1, "dbgfilter": { "to": 2014, "from": 2016 },
   "signals": [
     {"id": "V60_IGN_ANG_BTDC", "path": "Engine", "fmt": { "len": 8, "max": 63.5, "min": -64, "div": 2, "add": -64, "unit": "scalar" }, "name": "Ignition angle before top dead center"}
   ]},
@@ -675,7 +675,7 @@
   "signals": [
     {"id": "V60_FLI_INPUT", "path": "Fuel", "fmt": { "len": 8, "max": 100, "mul": 20, "div": 51, "unit": "percent" }, "name": "Fuel level input", "suggestedMetric": "fuelTankLevel"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "F443"}, "freq": 1,
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "F443"}, "freq": 1, "dbgfilter": { "to": 2014, "from": 2016 },
   "signals": [
     {"id": "V60_LOAD", "path": "Engine", "fmt": { "len": 16, "max": 25700, "mul": 20, "div": 51, "unit": "percent" }, "name": "Load"}
   ]},
@@ -687,19 +687,19 @@
   "signals": [
     {"id": "V60_M3_APP_CAN", "path": "Engine", "fmt": { "len": 8, "max": 100, "mul": 20, "div": 51, "unit": "percent" }, "name": "M3 APP, CAN"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "F6A2"}, "freq": 1,
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "F6A2"}, "freq": 1, "dbgfilter": { "to": 2014, "from": 2016 },
   "signals": [
     {"id": "V60_MIS_1", "path": "Engine", "fmt": {"bix": 96, "len": 8, "max": 255, "unit": "scalar" }, "name": "Cylinder 1 misfire"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "F6A3"}, "freq": 1,
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "F6A3"}, "freq": 1, "dbgfilter": { "to": 2014, "from": 2016 },
   "signals": [
     {"id": "V60_MIS_2", "path": "Engine", "fmt": {"bix": 96, "len": 8, "max": 255, "unit": "scalar" }, "name": "Cylinder 2 misfire"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "F6A4"}, "freq": 1,
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "F6A4"}, "freq": 1, "dbgfilter": { "to": 2014, "from": 2016 },
   "signals": [
     {"id": "V60_MIS_3", "path": "Engine", "fmt": {"bix": 96, "len": 8, "max": 255, "unit": "scalar" }, "name": "Cylinder 3 misfire"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "F6A5"}, "freq": 1,
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "F6A5"}, "freq": 1, "dbgfilter": { "to": 2014, "from": 2016 },
   "signals": [
     {"id": "V60_MIS_4", "path": "Engine", "fmt": {"bix": 96, "len": 8, "max": 255, "unit": "scalar" }, "name": "Cylinder 4 misfire"}
   ]},
@@ -779,7 +779,7 @@
   "signals": [
     {"id": "V60_GEAR_SELECTOR_P_0_R_1_N_2_D_3", "path": "Transmission", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Transmission gear selector p, 0 r, 1 n, 2 d, 3"}
   ]},
-{ "hdr": "7E1", "dbg": true, "cmd": {"22": "D904"}, "freq": 5,
+{ "hdr": "7E1", "cmd": {"22": "D904"}, "freq": 5, "dbgfilter": { "to": 2014, "from": 2016 },
   "signals": [
     {"id": "V60_ATF_T_VAR_2", "path": "Transmission", "fmt": { "len": 16, "max": 32767, "min": -32768, "sign": true, "unit": "celsius" }, "name": "Transmission fluid temperature, variant 2"}
   ]},
@@ -791,63 +791,63 @@
   "signals": [
     {"id": "V60_SLC2_CURRENT", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "milliamps" }, "name": "SLC2 current"}
   ]},
-{ "hdr": "7E1", "dbg": true, "cmd": {"22": "D910"}, "freq": 1,
+{ "hdr": "7E1", "cmd": {"22": "D910"}, "freq": 1, "dbgfilter": { "to": 2014, "from": 2016 },
   "signals": [
     {"id": "V60_SLC3_CURRENT", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "milliamps" }, "name": "SLC3 current"}
   ]},
-{ "hdr": "7E1", "dbg": true, "cmd": {"22": "DA34"}, "freq": 0.25,
+{ "hdr": "7E1", "cmd": {"22": "DA34"}, "freq": 0.25, "dbgfilter": { "to": 2014, "from": 2016 },
   "signals": [
     {"id": "V60_GEAR_RAT_ACT_7E1", "path": "Transmission", "fmt": { "len": 16, "max": 15.99, "div": 4096, "unit": "scalar" }, "name": "Gear ratio, actual"}
   ]},
-{ "hdr": "7E1", "dbg": true, "cmd": {"22": "DA3B"}, "freq": 5,
+{ "hdr": "7E1", "cmd": {"22": "DA3B"}, "freq": 5, "dbgfilter": { "to": 2014, "from": 2016 },
   "signals": [
     {"id": "V60_ATF_T_VAR_2_7E1", "path": "Transmission", "fmt": { "len": 16, "max": 32767, "min": -32768, "sign": true, "unit": "celsius" }, "name": "Transmission fluid temperature, variant 2"}
   ]},
-{ "hdr": "7E1", "dbg": true, "cmd": {"22": "DA3C"}, "freq": 1,
+{ "hdr": "7E1", "cmd": {"22": "DA3C"}, "freq": 1, "dbgfilter": { "to": 2014, "from": 2016 },
   "signals": [
     {"id": "V60_LOCK_UP_FUNCTION", "path": "Engine", "fmt": { "len": 8, "max": 84.66, "min": -0.333, "div": 3, "add": -0.333333, "unit": "scalar" }, "name": "Transmission lock-up function"}
   ]},
-{ "hdr": "7E1", "dbg": true, "cmd": {"22": "DA47"}, "freq": 0.25,
+{ "hdr": "7E1", "cmd": {"22": "DA47"}, "freq": 0.25, "dbgfilter": { "to": 2014, "from": 2016 },
   "signals": [
     {"id": "V60_GEAR_RAT_EXPECTED", "path": "Transmission", "fmt": { "len": 16, "max": 65.53, "div": 1000, "unit": "scalar" }, "name": "Gear ratio expected"}
   ]},
-{ "hdr": "7E1", "dbg": true, "cmd": {"22": "DA49"}, "freq": 1,
+{ "hdr": "7E1", "cmd": {"22": "DA49"}, "freq": 1, "dbgfilter": { "to": 2014, "from": 2016 },
   "signals": [
     {"id": "V60_LINEAR_P_SOLENOID_SLT_REQ", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "milliamps" }, "name": "Transmission line pressure solenoid current, requested"}
   ]},
-{ "hdr": "7E1", "dbg": true, "cmd": {"22": "DA4A"}, "freq": 1,
+{ "hdr": "7E1", "cmd": {"22": "DA4A"}, "freq": 1, "dbgfilter": { "to": 2014, "from": 2016 },
   "signals": [
     {"id": "V60_LINEAR_P_SOLENOID_SLT_CURRENT", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "milliamps" }, "name": "Transmission line pressure solenoid current"}
   ]},
-{ "hdr": "7E1", "dbg": true, "cmd": {"22": "DA4B"}, "freq": 1,
+{ "hdr": "7E1", "cmd": {"22": "DA4B"}, "freq": 1, "dbgfilter": { "to": 2014, "from": 2016 },
   "signals": [
     {"id": "V60_LOCK_UP_SOLENOID_SLU_REQ", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "milliamps" }, "name": "Torque converter lock-up solenoid, requested"}
   ]},
-{ "hdr": "7E1", "dbg": true, "cmd": {"22": "DA4C"}, "freq": 1,
+{ "hdr": "7E1", "cmd": {"22": "DA4C"}, "freq": 1, "dbgfilter": { "to": 2014, "from": 2016 },
   "signals": [
     {"id": "V60_LOCK_UP_SOLENOID_SLU_7E1", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "milliamps" }, "name": "Torque converter lock-up solenoid"}
   ]},
-{ "hdr": "7E1", "dbg": true, "cmd": {"22": "DA4D"}, "freq": 1,
+{ "hdr": "7E1", "cmd": {"22": "DA4D"}, "freq": 1, "dbgfilter": { "to": 2014, "from": 2016 },
   "signals": [
     {"id": "V60_LINEAR_P_SOLENOID_SL1_REQ", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "milliamps" }, "name": "Transmission linear pressure solenoid SL1, requested, current"}
   ]},
-{ "hdr": "7E1", "dbg": true, "cmd": {"22": "DA4E"}, "freq": 1,
+{ "hdr": "7E1", "cmd": {"22": "DA4E"}, "freq": 1, "dbgfilter": { "to": 2014, "from": 2016 },
   "signals": [
     {"id": "V60_LINEAR_P_SOLENOID_SL1", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "milliamps" }, "name": "Transmission linear pressure solenoid SL1 current"}
   ]},
-{ "hdr": "7E1", "dbg": true, "cmd": {"22": "DA4F"}, "freq": 1,
+{ "hdr": "7E1", "cmd": {"22": "DA4F"}, "freq": 1, "dbgfilter": { "to": 2014, "from": 2016 },
   "signals": [
     {"id": "V60_LINEAR_P_SOLENOID_SL2_REQ", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "milliamps" }, "name": "Transmission linear pressure solenoid SL2, requested, current"}
   ]},
-{ "hdr": "7E1", "dbg": true, "cmd": {"22": "DA50"}, "freq": 1,
+{ "hdr": "7E1", "cmd": {"22": "DA50"}, "freq": 1, "dbgfilter": { "to": 2014, "from": 2016 },
   "signals": [
     {"id": "V60_LINEAR_P_SOLENOID_SL2", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "milliamps" }, "name": "Transmission linear pressure solenoid SL2 current"}
   ]},
-{ "hdr": "7E1", "dbg": true, "cmd": {"22": "DA51"}, "freq": 1,
+{ "hdr": "7E1", "cmd": {"22": "DA51"}, "freq": 1, "dbgfilter": { "to": 2014, "from": 2016 },
   "signals": [
     {"id": "V60_LINEAR_P_SOLENOID_SL3_REQ", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "milliamps" }, "name": "Transmission linear pressure solenoid SL3, requested, current"}
   ]},
-{ "hdr": "7E1", "dbg": true, "cmd": {"22": "DA52"}, "freq": 1,
+{ "hdr": "7E1", "cmd": {"22": "DA52"}, "freq": 1, "dbgfilter": { "to": 2014, "from": 2016 },
   "signals": [
     {"id": "V60_LINEAR_P_SOLENOID_SL3", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "milliamps" }, "name": "Transmission linear pressure solenoid SL3 current"}
   ]},

@@ -9,3 +9,6 @@ test_cases:
 - expected_values:
     V60_AIR_MASS_DES: 988.9
   response: 7E80562D91F26A1
+- expected_values:
+    V60_AIR_MASS_DES: 1625.5
+  response: 7E80762D91F3F7F9C1C

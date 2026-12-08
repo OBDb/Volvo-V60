@@ -1,0 +1,8 @@
+command_id: 760.768.22EE04
+test_cases:
+- expected_values:
+    V60_LATERAL_ACCELEROMETER: 0
+    V60_SAS_STEER_WHL_ANG_SENS: -2.57016
+  response: |-
+    768100D62EE04F15500
+    76821FD042000000000

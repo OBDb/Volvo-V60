@@ -1,0 +1,5 @@
+command_id: 730.738.22DD01
+test_cases:
+- expected_values:
+    V60_ODO_PSCM: 179807
+  response: 7380662DD0102BE5F

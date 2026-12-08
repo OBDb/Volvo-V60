@@ -1,0 +1,5 @@
+command_id: 736.73E.22B116
+test_cases:
+- expected_values:
+    V60_FL_DIST: 255
+  response: 73E0462B116FF

@@ -1,0 +1,8 @@
+command_id: 7E1.22DA52
+test_cases:
+- expected_values:
+    V60_LINEAR_P_SOLENOID_SL3: 343
+  response: 7E90562DA520157
+- expected_values:
+    V60_LINEAR_P_SOLENOID_SL3: 344
+  response: 7E90562DA520158

@@ -9,3 +9,6 @@ test_cases:
 - expected_values:
     V60_AIR_FLOW_CYCLE_MG_S: 938.8
   response: 7E80562D91624AC
+- expected_values:
+    V60_AIR_FLOW_CYCLE_MG_S: 1625.6
+  response: 7E80762D9163F800000

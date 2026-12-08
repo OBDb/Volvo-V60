@@ -5,3 +5,8 @@ test_cases:
   response: |-
     728100862DA10000000
     7282100000000000000
+- expected_values:
+    V60_ACC_SETSPEED: 0
+  response: |-
+    728100862DA10000000
+    7282101000000000000

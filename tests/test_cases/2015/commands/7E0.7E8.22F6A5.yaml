@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.22F6A5
+test_cases:
+- expected_values:
+    V60_MIS_4: 0
+  response: |-
+    7E8101462F6A50B2400
+    7E821010000FFFFA50C
+    7E8222400000000FFFF

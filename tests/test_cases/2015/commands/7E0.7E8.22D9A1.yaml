@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.22D9A1
+test_cases:
+- expected_values:
+    V60_ATF_T_VAR_3: -60
+  response: 7E80462D9A100
+- expected_values:
+    V60_ATF_T_VAR_3: 67
+  response: 7E80462D9A17F

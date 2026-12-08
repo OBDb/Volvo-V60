@@ -1,0 +1,29 @@
+command_id: 7E0.7E8.220341
+test_cases:
+- expected_values:
+    V60_BOOST_AIR_T_7E0: 19.375
+  response: 7E8046203415F
+- expected_values:
+    V60_BOOST_AIR_T_7E0: 20.625
+  response: '7E80462034161'
+- expected_values:
+    V60_BOOST_AIR_T_7E0: 21.875
+  response: '7E80462034163'
+- expected_values:
+    V60_BOOST_AIR_T_7E0: 22.5
+  response: '7E80462034164'
+- expected_values:
+    V60_BOOST_AIR_T_7E0: 23.125
+  response: '7E80462034165'
+- expected_values:
+    V60_BOOST_AIR_T_7E0: 25
+  response: '7E80462034168'
+- expected_values:
+    V60_BOOST_AIR_T_7E0: 25.625
+  response: '7E80462034169'
+- expected_values:
+    V60_BOOST_AIR_T_7E0: 26.25
+  response: 7E8046203416A
+- expected_values:
+    V60_BOOST_AIR_T_7E0: 26.875
+  response: 7E8046203416B
