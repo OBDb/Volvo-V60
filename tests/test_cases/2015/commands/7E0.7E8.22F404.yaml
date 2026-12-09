@@ -4,5 +4,5 @@ test_cases:
     V60_CALC_LOAD: 0
   response: 7E80462F40400
 - expected_values:
-    V60_CALC_LOAD: 84.70588
-  response: 7E80462F404D8
+    V60_CALC_LOAD: 100
+  response: 7E80462F404FF
